@@ -1,3 +1,7 @@
+> Fork of [MultiAgentLearning/playground](https://github.com/MultiAgentLearning/playground) (Pommerman), Apache-2.0.
+>
+> **Added in this fork** (January 2020, by Olusanmi Hundogan, Bjorn Bruns and Filippo Maria Libardi): deep Q-learning agents trained from rendered pixels with prioritised experience replay, in `DeepRL/`; training and play entry points `run.py` and `play_pommerman.py`; match statistics in `stats/`; and changes to the environment, forward model and graphics under `pommerman/`. This code is experimental and was not verified while writing this note. The text below is the upstream README.
+
 # Playground
 
 > First time? check out our [website](https://www.pommerman.com) for more information,
